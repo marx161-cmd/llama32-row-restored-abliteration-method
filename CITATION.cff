@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If this method note is useful, cite this repository."
+title: "Sequential Edit State Preservation via Row-Norm Restoration"
+authors:
+  - name: "Marx"
+    alias: "marx161-cmd"
+date-released: "2026-06-05"
+repository-code: "https://github.com/marx161-cmd/llama32-row-restored-abliteration-method"
+keywords:
+  - "Llama 3.2"
+  - "model editing"
+  - "abliteration"
+  - "disinhibition"
+  - "row norm restoration"
+  - "direction editing"
+license: "MIT"

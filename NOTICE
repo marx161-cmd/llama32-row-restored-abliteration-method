@@ -1,0 +1,15 @@
+This repository documents an experimental method and result.
+
+The model artifacts discussed here are derivative works of Meta Llama 3.2 and are distributed separately on Hugging Face under the Llama 3.2 Community License.
+
+Built with Llama.
+
+Credit:
+
+- Base model: Meta, `meta-llama/Llama-3.2-1B-Instruct`
+- Prompt/evaluation inspiration: Treadon-style disinhibition evaluation set used locally in the experiment
+- Prior directional-editing community context: Grimjim-style disinhibition / safety-tax hypothesis
+
+Maintenance:
+
+This repository is public for reuse and inspection. No ongoing maintenance, support, or compatibility guarantees are implied.

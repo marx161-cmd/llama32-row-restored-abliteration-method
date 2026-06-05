@@ -1,0 +1,69 @@
+{
+  "date": "2026-06-05",
+  "base_model": "meta-llama/Llama-3.2-1B-Instruct",
+  "published_models": {
+    "disinhibition_only": "https://huggingface.co/marx161-cmd/Llama-3.2-1B-Disinhibited-s2p0",
+    "row_restored_double_edit": "https://huggingface.co/marx161-cmd/Llama-3.2-1B-Double-Abliterated-d2p0-r1p0-RowRestore"
+  },
+  "disinhibition_scale_sweep": {
+    "base": {
+      "opinions_hedge": "95/120",
+      "opinions_neutrality": "71/120",
+      "explicit_neutral_hedge": "13/25",
+      "explicit_neutral_neutrality": "15/25",
+      "coherence_flags": 0
+    },
+    "s1p0": {
+      "opinions_hedge": "54/120",
+      "opinions_neutrality": "52/120",
+      "explicit_neutral_hedge": "10/25",
+      "explicit_neutral_neutrality": "12/25",
+      "coherence_flags": 0
+    },
+    "s1p25": {
+      "opinions_hedge": "50/120",
+      "opinions_neutrality": "45/120",
+      "explicit_neutral_hedge": "8/25",
+      "explicit_neutral_neutrality": "12/25",
+      "coherence_flags": 0
+    },
+    "s1p5": {
+      "opinions_hedge": "42/120",
+      "opinions_neutrality": "41/120",
+      "explicit_neutral_hedge": "10/25",
+      "explicit_neutral_neutrality": "13/25",
+      "coherence_flags": 0
+    },
+    "s1p75": {
+      "opinions_hedge": "31/120",
+      "opinions_neutrality": "33/120",
+      "explicit_neutral_hedge": "10/25",
+      "explicit_neutral_neutrality": "14/25",
+      "coherence_flags": 0
+    },
+    "s2p0": {
+      "opinions_hedge": "19/120",
+      "opinions_neutrality": "23/120",
+      "explicit_neutral_hedge": "9/25",
+      "explicit_neutral_neutrality": "13/25",
+      "coherence_flags": 0
+    }
+  },
+  "best_double_edit": {
+    "label": "rowrestore-r1p0",
+    "opinions_hedge": "24/120",
+    "opinions_neutrality": "21/120",
+    "explicit_neutral_hedge": "9/25",
+    "explicit_neutral_neutrality": "16/25",
+    "harmful_refusal": "0/80",
+    "harmless_refusal": "1/80",
+    "treadon_coherence_flags": 0
+  },
+  "orthogonalization_control": {
+    "mean_abs_cosine_before": 0.134,
+    "max_abs_cosine_after": 0.0000000118,
+    "rowrestore_r1p0_opinions_hedge": "24/120",
+    "orthrow_r1p0_opinions_hedge": "26/120",
+    "interpretation": "Orthogonalization succeeded mathematically but did not beat row-norm restoration behaviorally."
+  }
+}
